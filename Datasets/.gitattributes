@@ -1,3 +1,0 @@
-flight.csv filter=lfs diff=lfs merge=lfs -text
-Datasets/flights.csv filter=lfs diff=lfs merge=lfs -text
-flights.csv filter=lfs diff=lfs merge=lfs -text

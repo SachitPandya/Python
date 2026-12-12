@@ -18,3 +18,6 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local-only scripts (contain camera/network details)
+06_Computer_Vision/rtsp_stream_viewer.py
