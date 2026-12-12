@@ -15,7 +15,7 @@ The folders are numbered in the order I learned things, so if you're following a
 | 03 | [`03_Advanced_Python`](03_Advanced_Python) | Decorators, context managers, iterators & generators, regex, multithreading, multiprocessing |
 | 04 | [`04_Machine_Learning`](04_Machine_Learning) | The ML journey, step by step (see below) |
 | 05 | [`05_Deep_Learning`](05_Deep_Learning) | Perceptron → ANN → CNN → RNN / LSTM |
-| 06 | [`06_Computer_Vision`](06_Computer_Vision) | OpenCV experiments: trackbars & colour channels, blur detection, RTSP stream viewer, dataset relabelling |
+| 06 | [`06_Computer_Vision`](06_Computer_Vision) | OpenCV experiments: trackbars & colour channels, blur detection, dataset relabelling |
 | 07 | [`07_Mini_Projects`](07_Mini_Projects) | A Snakes & Ladders game (Tkinter) and a self-restarting script |
 | — | [`Tests_and_Practice`](Tests_and_Practice) | Me getting tested. Results classified |
 | — | [`data`](data) | The datasets, images and videos the notebooks chew on |
